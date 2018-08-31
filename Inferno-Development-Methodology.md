@@ -1,0 +1,1 @@
+* Increment the version number in [lib/version.rb](https://github.com/siteadmin/inferno/blob/master/lib/version.rb) according to [semantic versioning](https://semver.org/)
