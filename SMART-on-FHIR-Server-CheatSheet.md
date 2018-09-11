@@ -63,4 +63,4 @@ Registration Required | OAuth Support | Dyanmic Registration | Manual Registrati
 
 * client_id and client_secrets are not validated by the server.  Options are present for simulating authentication errors.
 * Although the endpoints listed on the site indicate https the 'iss' param given is http and does not match (works if you use http)
-* Should we be testing Provider Standalone Launch Sequence
+* Should we be testing Provider Standalone Launch Sequence?
