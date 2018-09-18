@@ -58,6 +58,9 @@ Registration Optional (required for authorization) | OAuth Support
 
 * Provides a List of [Open and Production Endpoints](https://open.epic.com/MyApps/Endpoints)
 
+### Creating an Account
+Uses
+
 ## [HSPC](https://sandbox.hspconsortium.org/)
 Registration Required | OAuth Support | Dyanmic Registration | Manual Registration
 
