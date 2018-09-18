@@ -62,6 +62,14 @@ Registration Optional (required for authorization) | OAuth Support
 Users can log in via OpenID from a number of account providers including Google, Yahoo, AOL.  A credit card is required for identity verification.
 ![Epic Credit Card Charge Image](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/epic_credit_card.png)
 
+### Adding an application
+Once logged in a user can create an application by filling out a form
+![Epic Add an App Image](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/epic_add_app.png)
+![Epic Add an App Image 2](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/epic_add_app_questions1.png)
+![Epic Add an App Image 3](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/epic_add_app_question2.png)
+
+Submissions are not instantly activated and must be registered and approved in a multistep process.
+
 ## [HSPC](https://sandbox.hspconsortium.org/)
 Registration Required | OAuth Support | Dyanmic Registration | Manual Registration
 
