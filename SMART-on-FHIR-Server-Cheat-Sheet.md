@@ -48,6 +48,12 @@ Registration optional (required for authorization) | OAuth Support
 ### Creating an Account
 ![Cerner Account Creation Page](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/cerner_create_account.png)
 
+### Registering an App
+
+![Cerner Homepage Image](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/cerner_add_app.png)
+![Cerner Register](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/cerner_register_app.png)
+![Cerner Patient Scope](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/cerner_scope.png)
+
 ## [Epic](https://open.epic.com/)
 Registration Optional (required for authorization) | OAuth Support
 
