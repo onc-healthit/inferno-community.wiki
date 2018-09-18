@@ -62,6 +62,8 @@ Registration Optional (required for authorization) | OAuth Support
 
 ### Endpoints
 
+* Open Endpoint: https://open-ic.epic.com/FHIR/api/FHIR/DSTU2/
+
 You can also [test out their FHIR API in the browser](https://open.epic.com/Clinical/FHIR?whereTo=patient).
 
 * Provides a List of [Open and Production Endpoints](https://open.epic.com/MyApps/Endpoints)
