@@ -1,3 +1,6 @@
+[EHR FHIR Support](https://docs.smarthealthit.org/fhir-support/)
+
+
 # SMART-on-FHIR
 
 ## [SMART Sandbox](http://docs.smarthealthit.org/sandbox/)
