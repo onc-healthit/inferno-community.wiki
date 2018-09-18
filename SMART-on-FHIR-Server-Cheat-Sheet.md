@@ -45,6 +45,12 @@ Registration optional (required for authorization) | OAuth Support
 * Provider Endpoint: https://fhir-ehr.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/:resource[?:parameters]
 * Patient: https://fhir-myrecord.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca/:resource[?:parameters]
 
+### Creating an Account
+
+#### Requirements:
+* Email Address
+* Two Security Questions
+
 ## [Epic](https://open.epic.com/)
 Registration Optional (required for authorization) | OAuth Support
 
