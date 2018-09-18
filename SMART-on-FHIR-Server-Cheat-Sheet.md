@@ -62,7 +62,7 @@ Registration Optional (required for authorization) | OAuth Support
 
 ### Endpoints
 
-You can also [test out their FHIR API in the browser](https://open.epic.com/Clinical/FHIR?whereTo=patient)
+You can also [test out their FHIR API in the browser](https://open.epic.com/Clinical/FHIR?whereTo=patient).
 
 * Provides a List of [Open and Production Endpoints](https://open.epic.com/MyApps/Endpoints)
 
