@@ -59,7 +59,8 @@ Registration Optional (required for authorization) | OAuth Support
 * Provides a List of [Open and Production Endpoints](https://open.epic.com/MyApps/Endpoints)
 
 ### Creating an Account
-Uses
+Users can log in via OpenID from a number of account providers including Google, Yahoo, AOL.  A credit card is required for identity verification.
+![Epic Credit Card Charge Image](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/epic_credit_card.png)
 
 ## [HSPC](https://sandbox.hspconsortium.org/)
 Registration Required | OAuth Support | Dyanmic Registration | Manual Registration
