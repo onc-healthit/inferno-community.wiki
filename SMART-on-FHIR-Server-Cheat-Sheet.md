@@ -86,6 +86,13 @@ Submissions are not instantly activated and must be registered and approved in a
 ## [HSPC](https://sandbox.hspconsortium.org/)
 Registration Required | OAuth Support | Dyanmic Registration | Manual Registration
 
+### Creating an account
+![HSPC Login URL](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/hspc_login.png)
+### Creating a sandbox
+![HSPC Create Sandbox](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/hspc_create_sandbox.png)
+### Sandbox Homepage
+![HSPC Sandbox Homepage](https://github.com/siteadmin/inferno/blob/wiki/wiki/img/hspc_sandbox_homepage.png)
+
 ### Notes
 * The SMART Sandbox hyperlink is http as the https site does not deliver the static files :(
 
