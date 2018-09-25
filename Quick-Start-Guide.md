@@ -1,11 +1,11 @@
+This **Quick Start Guide** quickly introduces the concept of Inferno and shows you how to use the ONC Inferno Reference Implementation against a publicly available SMART-on-FHIR sandbox.
+
 * [Step 1: Build a SMART-on-FHIR Sandbox](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-1-build-a-smart-on-fhir-sandbox)
 * [Step 2: Open Inferno](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-2-open-inferno)
 * [Step 3: Get the Conformance Statement](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-3-get-the-conformance-statement)
 * [Step 4: Register Inferno with the OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-4-register-inferno-with-the-sandbox-fhir-server)
 * [Step 5: Launch the Inferno App](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-5-launch-the-inferno-app)
 * [Step 6: Test Argonaut Profile Conformance](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-6-test-argonaut-profile-conformance)
-
-Inferno, a project for The Office of the National Coordinator for Health Information Technology, is a tool designed to test and certify health IT systems for conformance to interoperability standards. The tool is organized into a series of test sequences, each of which perform a set of actions against a FHIR server and related security services. These actions contain tests to ensure that the server is responding to client requests as expected.
 
 # Step 1: Build a SMART-on-FHIR Sandbox
 
