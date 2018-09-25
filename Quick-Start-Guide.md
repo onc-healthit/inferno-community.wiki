@@ -1,0 +1,54 @@
+Inferno, a project for The Office of the National Coordinator for Health Information Technology, is a tool designed to test and certify health IT systems for conformance to interoperability standards. The tool is organized into a series of test sequences, each of which perform a set of actions against a FHIR server and related security services. These actions contain tests to ensure that the server is responding to client requests as expected.
+
+# Step 1: Build a Sandbox FHIR Server
+
+Before you begin using Inferno, you need a FHIR server to test.  Many vendors (including, Epic, Cerner, AllScripts, etc.) have released public-facing FHIR server sandboxes that developers can use to test out FHIR applications.  For the purposes of this guide, you will be using a sandbox provided by the [Health Services Platform Consortium (HSPC)](https://www.hspconsortium.org/).
+
+* Go to https://sandbox.hspconsortium.org/#/start
+* Press the "Sign Up" button on the welcome page
+* Follow the instructions to create an HSPC account
+* Create a new DSTU 2 Sandbox
+* Locate the SMART DSTU2 FHIR endpoint found under Settings
+
+# Step 2: Open Inferno
+
+Now that you have a sandbox FHIR server set up, you can start using Inferno:
+
+* Go to http://inferno.healthit.gov/inferno
+* Enter the SMART DSTU2 FHIR endpoint into the prompt and click "Begin"
+
+Inferno is organized into a series of test sequences, each which perform a set of actions against a FHIR server and related security services. These actions contain tests to ensure that the FHIR server is responding to client requests as expected.
+
+# Step 3: Get the Conformance Statement
+The first step of any FHIR server testing is discovering the capabilities of the FHIR server.  The [Conformance Statement](https://www.hl7.org/fhir/DSTU2/conformance.html) includes technical details about the FHIR server, including its OAuth endpoints and support for various FHIR resources.
+
+* Click the “Run” button for the 'Conformance Statement' sequence
+* Inferno will run a series of tests related to the Conformance Statement and returns test results
+* Inferno includes many details about each test, the HTTP(S) requests and responses, and reasons why the tests may have failed.  To see these details, click on any of the tests:
+
+# Step 4: Register Inferno with the Sandbox FHIR Server
+
+Before the Inferno client can launch a SMART-on-FHIR application that retrieves data from the FHIR server, it needs to be registered with the FHIR server.  This can be done manually or through the [OAuth 2.0 Dynamic Client Registration Protocol](https://tools.ietf.org/html/rfc7591). For this quick start guide, use the Dynamic Registration sequence:
+
+* Click the “Run” button for the 'Dynamic Registration' sequence
+* When asked for the test parameters, leave the default values alone and click 'Execute'
+* This sequence will return a `client ID` for the Inferno client, to be used in the next step
+
+# Step 5: Launch the Inferno App
+
+*Note: Once you have run the dynamic registration sequence, you may run either the Patient Standalone Launch Sequence or the Provider EHR Launch Sequence.*
+
+This quick-start guide will focus on the [Patient Standalone Launch Sequence](http://www.hl7.org/fhir/smart-app-launch/#standalone-launch-sequence):
+
+* Click the “Run” button for the 'Patient Standalone Launch' sequence
+* Click "Execute" to launch the sequence.
+* The Standalone Launch Sequence will redirect you to a patient picker.
+* Select a patient by clicking on a patient name
+* Click “Authorize” to authorize Inferno
+* This sequence will provide Inferno with a `patient ID` (which will limit the profile conformance tests to a single patient) and a `bearer token` (which serves as the authorization mechanism for future requests to the FHIR server)
+
+# Step 6: Test Argonaut Profile Conformance
+
+Now that the Inferno app has been launched, you can use the `patient ID` and `bearer token` to query patient data from the FHIR server.  The responses to these queries will be used to judge how conformant the FHIR server is to the profiles in the [Argonaut Data Query Implementation Guide](http://www.fhir.org/guides/argonaut/r2).
+
+* Click the “Run” button for the 'Patient' sequence (the first of the Argonaut Profile Conformance sequences)
