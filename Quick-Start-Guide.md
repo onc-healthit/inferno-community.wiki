@@ -26,14 +26,24 @@ Now that you have a sandbox FHIR server set up, you can start using Inferno:
 * Go to http://inferno.healthit.gov/inferno
 * Enter the SMART DSTU2 FHIR endpoint into the prompt and click "Begin"
 
+![Inferno Splash](images/inferno_splash.png)
+
 Inferno is organized into a series of test sequences, each which perform a set of actions against a FHIR server and related security services. These actions contain tests to ensure that the FHIR server is responding to client requests as expected.
 
 # Step 3: Get the Conformance Statement
 The first step of any FHIR server testing is discovering the capabilities of the FHIR server.  The [Conformance Statement](https://www.hl7.org/fhir/DSTU2/conformance.html) includes technical details about the FHIR server, including its OAuth endpoints and support for various FHIR resources.
 
 * Click the “Run” button for the 'Conformance Statement' sequence
+
+![Conformance](images/conformance.png)
+
 * Inferno will run a series of tests related to the Conformance Statement and returns test results
+
+![Conformance Results](images/conformance_results.png)
+
 * Inferno includes many details about each test, the HTTP(S) requests and responses, and reasons why the tests may have failed.  To see these details, click on any of the tests:
+
+![Conformance Results Detail](images/conformance_results_detail.png)
 
 # Step 4: Register Inferno with the Sandbox FHIR Server
 
@@ -41,6 +51,9 @@ Before the Inferno client can launch a SMART-on-FHIR application that retrieves 
 
 * Click the “Run” button for the 'Dynamic Registration' sequence
 * When asked for the test parameters, leave the default values alone and click 'Execute'
+
+![Dynamic Registration](images/dynamic_registration.png)
+
 * This sequence will return a `client ID` for the Inferno client, to be used in the next step
 
 # Step 5: Launch the Inferno App
@@ -50,10 +63,18 @@ Before the Inferno client can launch a SMART-on-FHIR application that retrieves 
 This quick-start guide will focus on the [Standalone Launch Sequence](http://www.hl7.org/fhir/smart-app-launch/#standalone-launch-sequence):
 
 * Click the “Run” button for the 'Standalone Launch' sequence
-* Click "Execute" to launch the sequence.
-* The Standalone Launch Sequence will redirect you to a patient picker.
-* Select a patient by clicking on a patient name
+* Click "Execute" to launch the sequence
+
+![Standalone Launch](images/standalone_launch.png)
+
+* The Standalone Launch Sequence will redirect you to a patient picker. Select a patient by clicking on a patient name
+
+![Patient Picker](images/patient_picker.png)
+
 * Click “Authorize” to authorize Inferno
+
+![Authorize](images/authorize.png)
+
 * This sequence will provide Inferno with a `patient ID` (which will limit the profile conformance tests to a single patient) and a `bearer token` (which serves as the authorization mechanism for future requests to the FHIR server)
 
 # Step 6: Test Argonaut Profile Conformance
