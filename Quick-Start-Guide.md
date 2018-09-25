@@ -17,6 +17,8 @@ Before you begin using Inferno, you need a FHIR server to test.  Many vendors (i
 * Create a new DSTU 2 Sandbox
 * Locate the SMART DSTU2 FHIR endpoint found under Settings
 
+![Sandbox](images/sandbox.png)
+
 # Step 2: Open Inferno
 
 Now that you have a sandbox FHIR server set up, you can start using Inferno:
