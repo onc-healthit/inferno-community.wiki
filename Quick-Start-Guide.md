@@ -1,4 +1,4 @@
-* [Step 1: Build a Sandbox FHIR and OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-1-build-a-sandbox-fhir-and-oauth-20-server)
+* [Step 1: Build a SMART-on-FHIR Sandbox](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-1-build-a-smart-on-fhir-sandbox)
 * [Step 2: Open Inferno](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-2-open-inferno)
 * [Step 3: Get the Conformance Statement](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-3-get-the-conformance-statement)
 * [Step 4: Register Inferno with the OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-4-register-inferno-with-the-sandbox-fhir-server)
@@ -7,7 +7,7 @@
 
 Inferno, a project for The Office of the National Coordinator for Health Information Technology, is a tool designed to test and certify health IT systems for conformance to interoperability standards. The tool is organized into a series of test sequences, each of which perform a set of actions against a FHIR server and related security services. These actions contain tests to ensure that the server is responding to client requests as expected.
 
-# Step 1: Build a Sandbox FHIR and OAuth 2.0 Server
+# Step 1: Build a SMART-on-FHIR Sandbox
 
 Before you begin using Inferno, you need a FHIR server to test.  Many vendors (including, Epic, Cerner, AllScripts, etc.) have released public-facing FHIR server sandboxes that developers can use to test out FHIR applications.  For the purposes of this guide, you will be using a sandbox provided by the [Health Services Platform Consortium (HSPC)](https://www.hspconsortium.org/).
 
