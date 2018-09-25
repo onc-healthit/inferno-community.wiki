@@ -1,7 +1,7 @@
-* [Step 1: Build a Sandbox FHIR and OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-1-build-a-sandbox-fhir-and-oauth-2-0-server)
+* [Step 1: Build a Sandbox FHIR and OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-1-build-a-sandbox-fhir-and-oauth-20-server)
 * [Step 2: Open Inferno](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-2-open-inferno)
 * [Step 3: Get the Conformance Statement](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-3-get-the-conformance-statement)
-* [Step 4: Register Inferno with the OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-4-register-inferno-with-the-oauth-2-0-server)
+* [Step 4: Register Inferno with the OAuth 2.0 Server](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-4-register-inferno-with-the-sandbox-fhir-server)
 * [Step 5: Launch the Inferno App](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-5-launch-the-inferno-app)
 * [Step 6: Test Argonaut Profile Conformance](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-6-test-argonaut-profile-conformance)
 
