@@ -43,11 +43,11 @@ Before the Inferno client can launch a SMART-on-FHIR application that retrieves 
 
 # Step 5: Launch the Inferno App
 
-*Note: Once you have run the dynamic registration sequence, you may run either the Patient Standalone Launch Sequence or the Provider EHR Launch Sequence.*
+*Note: Once you have run the dynamic registration sequence, you may run either the Standalone Launch Sequence or the EHR Launch Sequence.*
 
-This quick-start guide will focus on the [Patient Standalone Launch Sequence](http://www.hl7.org/fhir/smart-app-launch/#standalone-launch-sequence):
+This quick-start guide will focus on the [Standalone Launch Sequence](http://www.hl7.org/fhir/smart-app-launch/#standalone-launch-sequence):
 
-* Click the “Run” button for the 'Patient Standalone Launch' sequence
+* Click the “Run” button for the 'Standalone Launch' sequence
 * Click "Execute" to launch the sequence.
 * The Standalone Launch Sequence will redirect you to a patient picker.
 * Select a patient by clicking on a patient name
