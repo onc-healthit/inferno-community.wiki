@@ -68,6 +68,10 @@ This quick-start guide will focus on the [Standalone Launch Sequence](http://www
 
 ![Standalone Launch](images/standalone_launch.png)
 
+* Note: this launch requires you to temporarily leave Inferno to complete the OAuth/OpenID handshake.  Inferno will prompt you for confirmation before you are redirected:
+
+![Redirect](images/redirect.png)
+
 * The Standalone Launch Sequence will redirect you to a patient picker. Select a patient by clicking on a patient name
 
 ![Patient Picker](images/patient_picker.png)
