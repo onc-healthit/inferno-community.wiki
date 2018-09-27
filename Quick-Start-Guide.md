@@ -1,4 +1,4 @@
-This **Quick Start Guide** quickly introduces the concept of Inferno and shows you how to use the ONC Inferno Reference Implementation against a publicly available SMART-on-FHIR sandbox.
+This **Quick Start Guide** introduces the concept of Inferno and shows you how to use the ONC Inferno Reference Implementation against a publicly available SMART-on-FHIR sandbox.
 
 * [Step 1: Build a SMART-on-FHIR Sandbox](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-1-build-a-smart-on-fhir-sandbox)
 * [Step 2: Open Inferno](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide#step-2-open-inferno)
