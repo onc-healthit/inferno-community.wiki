@@ -1,1 +1,0 @@
-![Inferno Logo](https://github.com/siteadmin/inferno/blob/master/public/images/inferno_logo.png)
