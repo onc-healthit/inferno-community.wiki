@@ -14,8 +14,9 @@ To offer flexibility in development and maintain quality, working code on the `m
 
 ## Release Activites
 For scheduled releases, one of the Inferno devs will:
-  * Run the unit tests to catch potential regression issues (`bundle exec rake`)
-  * Increment the version number in [lib/version.rb](https://github.com/siteadmin/inferno/blob/master/lib/version.rb) according to [semantic versioning](https://semver.org/)
-  * Test the [docker-based deployment to the ONC infrastructure](https://github.com/siteadmin/inferno-site-overlay)
-  * Create a pull request for `development` into `master`, including the changelog for the release in the pull request description and assign another Inferno developer as a reviewer
-  * The assigned reviewer runs the unit tests and performs a cursory run-through of the application front-end, then approves the pull request and **does not delete the `development` branch**
+* Run the unit tests to catch potential regression issues (`bundle exec rake`)
+* Increment the version number in [lib/version.rb](https://github.com/siteadmin/inferno/blob/master/lib/version.rb) according to [semantic versioning](https://semver.org/)
+* Test the [docker-based deployment to the ONC infrastructure](https://github.com/siteadmin/inferno-site-overlay)
+* Create a pull request for `development` into `master`, including the changelog for the release in the pull request description and assign another Inferno developer as a reviewer
+* The assigned reviewer runs the unit tests and performs a cursory run-through of the application front-end, then approves the pull request and **does not delete the `development` branch**
+* The assigned reviewer then [tags the release](https://github.com/siteadmin/inferno/releases) and includes a changelog.
