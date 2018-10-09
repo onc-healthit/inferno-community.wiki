@@ -19,4 +19,6 @@ For scheduled releases, one of the Inferno devs will:
 * Test the [docker-based deployment to the ONC infrastructure](https://github.com/siteadmin/inferno-site-overlay)
 * Create a pull request for `development` into `master`, including the changelog for the release in the pull request description and assign another Inferno developer as a reviewer
 * The assigned reviewer runs the unit tests and performs a cursory run-through of the application front-end, then approves the pull request and **does not delete the `development` branch**
+* Test on `infernotest.healthit.gov`
 * The assigned reviewer then [tags the release](https://github.com/siteadmin/inferno/releases) and includes a changelog.
+* Deploy to `inferno.healthit.gov`
