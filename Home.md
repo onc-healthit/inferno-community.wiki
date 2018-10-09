@@ -7,7 +7,7 @@ If you are new to FHIR or SMART-on-FHIR, you may want to review the [Inferno Qui
 
 ##### Table of Contents  
 [Inferno-Development-Methodology](https://github.com/siteadmin/inferno/wiki/Inferno-Development-Methodology)  
-[Quick Start Guide](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide)
-[SMART-on-FHIR CheatSheet](https://github.com/siteadmin/inferno/wiki/SMART-on-FHIR-Server-Cheat-Sheet)
-[Troubleshooting](https://github.com/siteadmin/inferno/wiki/Troubleshooting)
-[Using with Continuous Integration](https://github.com/siteadmin/inferno/wiki/Using-with-Continuous-Integration-Systems)
+[Quick Start Guide](https://github.com/siteadmin/inferno/wiki/Quick-Start-Guide)  
+[SMART-on-FHIR CheatSheet](https://github.com/siteadmin/inferno/wiki/SMART-on-FHIR-Server-Cheat-Sheet)  
+[Troubleshooting](https://github.com/siteadmin/inferno/wiki/Troubleshooting)  
+[Using with Continuous Integration](https://github.com/siteadmin/inferno/wiki/Using-with-Continuous-Integration-Systems)  
