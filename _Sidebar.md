@@ -1,5 +1,5 @@
 * # Sandboxes
   * [SMART Sandbox](https://github.com/siteadmin/inferno/wiki/SMART-Sandbox)
-  * [Epic]
+  * [Epic](https://github.com/siteadmin/inferno/wiki/Epic-Sandbox)
   * [Allscripts]
   * [Cerner](https://github.com/siteadmin/inferno/wiki/Cerner-Sandbox)
