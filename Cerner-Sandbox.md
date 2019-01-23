@@ -7,3 +7,12 @@ FHIR Server URL: **https://fhir-open.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-
 See the [Cerner Documentation](https://fhir.cerner.com/millennium/dstu2/) for more details.
 
 ## [Secure Sandbox](https://code.cerner.com/developer/smart-on-fhir/apps)
+
+### Creating an Account
+![Cerner Account Creation Page](images/cheatsheet/cerner_create_account.png)
+
+### Registering an App
+
+![Cerner Homepage Image](images/cheatsheet/cerner_add_app.png)
+![Cerner Register](images/cheatsheet/cerner_register_app.png)
+![Cerner Patient Scope](images/cheatsheet/cerner_scope.png)
