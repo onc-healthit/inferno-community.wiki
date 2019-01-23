@@ -5,6 +5,9 @@
 ## Allscripts
 Registration optional (required for authorization) | OAuth Support | Public and Confidential Clients
 
+### Signing Up
+[Developer Signup Documentation](https://developer.allscripts.com/content/fhir/content/Developer_Signup/index.html)
+
 ### Sandboxes Available
 * DSTU2
     - Professional 17.1
