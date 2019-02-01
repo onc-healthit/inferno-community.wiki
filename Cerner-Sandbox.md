@@ -35,4 +35,4 @@ For the list of resources, visit http://fhir.cerner.com/.
 
 ### Useful Links
 [Forum for Cerner Fhir Developers](https://groups.google.com/forum/#!forum/cerner-fhir-developers)
-
+[Smart on Fhir tutorial](https://engineering.cerner.com/smart-on-fhir-tutorial/#introduction)
