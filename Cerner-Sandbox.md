@@ -27,7 +27,7 @@ Clicking the app you just created will show you the client-id you can use with I
 
 Launch inferno using https://fhir-myrecord.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca
 
-Cerner does not allow use of wildcards(*). So instead of patient/*.read you will need to specify a particular scope of resource you will be using. 
+Cerner does not allow use of wildcards(\*). So instead of patient/\*.read you will need to specify a particular scope of resource you will be using. 
 Something like "patient/Patient.read patient/Observation.read patient/AllergyIntolerance.read" etc. 
 For the list of resources, visit http://fhir.cerner.com/.
 
