@@ -11,8 +11,8 @@ See the [Cerner Documentation](https://fhir.cerner.com/millennium/dstu2/) for mo
 ### Creating an Account
 Create an account at **https://cernercare.com/accounts/create**
 
-### Registering an App
-
+### Registering an App for Standalone
+General instructions: https://engineering.cerner.com/smart-on-fhir-tutorial/#registration16
 ![Cerner Homepage Image](images/cheatsheet/cerner_add_app.png)
 ![Cerner Register](images/cheatsheet/cerner_register_app.png)
 ![Cerner Patient Scope](images/cheatsheet/cerner_scope.png)
