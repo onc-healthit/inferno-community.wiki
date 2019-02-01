@@ -9,7 +9,7 @@ See the [Cerner Documentation](https://fhir.cerner.com/millennium/dstu2/) for mo
 ## [Secure Sandbox](https://code.cerner.com/developer/smart-on-fhir/apps)
 
 ### Creating an Account
-![Cerner Account Creation Page](images/cheatsheet/cerner_create_account.png)
+Create an account at **https://cernercare.com/accounts/create**
 
 ### Registering an App
 
