@@ -23,3 +23,21 @@ Once logged in a user can create an application by filling out a form
 ![Epic Add an App Image 3](images/cheatsheet/epic_add_app_question2.png)
 
 Submissions are not instantly activated and must be registered and approved in a multistep process.
+
+### Launching using Standalone
+Use the nonprod client id specified from the app you created. 
+
+Use user: fhirjason pw: epicepic1 to log into the mychart page and select Jason Argonaut
+
+### Launching with EHR Launch
+
+Navigate to the [Epic Launchpad](https://open.epic.com/Launchpad/OAuth2Sso) to select your patient 
+
+Click "Launch App" after you started the EHR launch sequence
+
+Sample patients and patient id's:
+* Jason Argonaut : Tbt3KuCY0B5PSrJvCu2j-PlK.aiHsu2xUjUM8bWpetXoB
+* James Kirk : ToHDIzZiIn5MNomO309q0f7TCmnOq6fbqOAWQHA1FRjkB
+* Emily Williams : TwncfOQytqCYtmJKvdpDOSU7U1upj6s9crg-PFHQgSO0B
+
+
