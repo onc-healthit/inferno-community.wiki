@@ -1,7 +1,7 @@
 Cerner Provides both open (no registration required) and secure (registration required) sandboxes.
 
 ## Open Sandbox
-FHIR EHR-launch Server URL: ** https://fhir-ehr.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca**
+FHIR EHR-launch Server URL: **https://fhir-ehr.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca**
 
 FHIR Standalone Server URL: **https://fhir-myrecord.sandboxcerner.com/dstu2/0b8a0111-e8e6-4c26-a91c-5069cbc6b1ca**
 
