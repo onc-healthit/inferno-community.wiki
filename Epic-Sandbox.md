@@ -6,7 +6,7 @@ Registration Optional (required for authorization) | OAuth Support
 
 ### Endpoints
 
-* Open Endpoint: https://open-ic.epic.com/FHIR/api/FHIR/DSTU2/
+* Open Endpoint: https://open-ic.epic.com/argonaut/api/FHIR/Argonaut/
 
 You can also [test out their FHIR API in the browser](https://open.epic.com/Clinical/FHIR?whereTo=patient).
 
