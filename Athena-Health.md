@@ -1,4 +1,4 @@
-## Athena Health(https://open.epic.com/)
+## Athena Health
 Athena health supports DSTU2 FHIR API's, but it does not support SMART ON FHIR. 
 
 ## Creating a sandbox
