@@ -9,6 +9,8 @@ Athena health supports DSTU2 FHIR API's, but it does not support SMART ON FHIR.
 
 You can look and test the API's on their [site](https://developer.athenahealth.com/io-docs)
 
+FHIR Endpoint: https://api.athenahealth.com/preview1/{PracticeId}/{DepartmentId}/fhir/dstu2
+
 For PracticeId, you can select either 195900 or 1128700. For DepartmentId, you can select 1.
 
 
