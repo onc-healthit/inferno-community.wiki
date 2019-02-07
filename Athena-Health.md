@@ -1,5 +1,5 @@
 ## Athena Health
-Athena health supports DSTU2 FHIR API's, but it does not support SMART ON FHIR. 
+Athena Health supports DSTU2 FHIR API's, but it does not support SMART on FHIR. 
 
 ## Creating a sandbox
 
