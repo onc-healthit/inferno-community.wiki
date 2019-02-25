@@ -109,7 +109,7 @@ Once logged in a user can create an application by filling out a form
 Submissions are not instantly activated and must be registered and approved in a multistep process.
 
 ## [HSPC](https://sandbox.hspconsortium.org/)
-Registration Required | OAuth Support | Dyanmic Registration | Manual Registration
+Registration Required | OAuth Support | Dynamic Registration | Manual Registration
 
 ### Creating an account
 ![HSPC Login URL](images/cheatsheet/hspc_login.png)
