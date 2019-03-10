@@ -11,5 +11,10 @@ These sequences are defined by files under the lib/app/modules directory. Each s
 | test_id_prefix | A unique identifier for the sequence. |
 | requires | List of variables from the testing instance that are needed to run the sequence. They will appear as inputs in a modal popup after trying to run the sequence. |
 | defines | List of variables that this sequence provides values for. These are effectively outputs of the sequence that gets saved to the testing instance. |
+| optional | If specified, makes the sequence not count against the overall result of the test group. |
+| show_uris | If specified, shows the launch and redirect URI's in the modal popup when run. |
+
+## Adding Assertions
+
 
 
