@@ -1,7 +1,7 @@
 Testing in Inferno is split up into discrete "sequences". Each sequence represents some aspect of the API you want to test and is comprised of smaller "assertions". For example, the Conformance Statement sequence is meant to test if the specified server is able to supply a properly formatted conformance statement. It does this by checking a series of assertions and determines the sequence result based on if each assertion passed or failed. 
 
 ## Creating a Sequence File
-These sequences are defined by files under the lib/app/modules directory. Each sequence derives from the SequenceBase class which provides properties and functionalities needed to run the sequence. 
+These sequences are defined by files under the lib/app/modules directory. Each sequence derives from the SequenceBase class which provides properties and functionality needed to run the sequence. 
 
 | Property | Description |
 | --- | --- |
