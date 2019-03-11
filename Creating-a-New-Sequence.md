@@ -1,8 +1,9 @@
-## Test Structure
+## Understanding the Testing Structure
 The total collection, order, and grouping of tests in an Inferno instance is called a module. A module is comprised of "test sets", each of which contains a view and a collection of test groups. The view determines how the tests are presented to the user and the test groups are ordered collections of sequences that share a common theme. 
 
-A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server has a properly formatted conformance statement. It does this by testing if the supplied statement states JSON support, describes SMART on FHIR core capabilities, and lists supported Argonaut profiles. Each of these tests is comprised of several "assertions", which are just checks to see if something is true.
+A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server has a properly formatted conformance statement. It does this by testing if the supplied conformance statement describes SMART on FHIR core capabilities, states JSON support, and lists supported Argonaut profiles. Each of these tests is comprised of several "assertions", which are just checks to see if something is true.
 
+The following represents the hierarchy of testing entities within Inferno:
 ```
 Module
   Test Sets
@@ -13,7 +14,9 @@ Module
 ```
 
 ## Creating a Sequence File
-Each sequence derives from the SequenceBase class which provides the properties and functionality needed to run the sequence. 
+A sequence is defined by a ruby class that extends the SequenceBase class. Each sequence contains properties that describe what the test is for and what is required for it to run. 
+
+The following is a list of sequence properties and what they are for:
 
 | Property | Description |
 | --- | --- |
