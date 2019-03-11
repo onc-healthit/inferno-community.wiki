@@ -42,13 +42,16 @@ test 'Short description of what this assertion tests for' do
       link 'You can specify a link here display when the user opens the test result. This is optional'
       desc 'A longer description of what this assertion tests for'
    }
-   your code here
-   assert (expression that evaluates to a boolean), 'This message displays on failure'
+   # your code here
+   assert something_that_should_be_true, 'This message displays on failure'
 end
 ```
 
 # Creating a Module File
-Once you have the sequences you want to add, you can add them to an existing module file or create a new one. 
+Once you have the sequences you want to add, you can add them to an existing module file or create a new one. Modules are defined by configuration files in the lib/app/modules directory. Create a new file (make sure it ends in "_module.yml") here to add your own module. 
+
+The module file structures the sequences into groups and describes some ways they are presented to the user, but all the actual testing is done in the sequence files you created above. Each module will have a title, description, FHIR version, default test set, and a group of test sets. 
+
 ```
 name: example_module
 title: Title you want displayed on the landing page
