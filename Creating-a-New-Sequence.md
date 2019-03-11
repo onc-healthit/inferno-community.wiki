@@ -14,7 +14,21 @@ These sequences are defined by files under the lib/app/modules directory. Each s
 | optional | If specified, makes the sequence not count against the overall result of the test group. |
 | show_uris | If specified, shows the launch and redirect URI's in the modal popup when run. |
 
-## Adding Assertions
+### Adding Assertions
+
+Assertions can be added to a sequence through the function "test". 
+```ruby
+test 'Short description of what this assertion tests for' do 
+   metadata {
+      id '01'
+      link 'You can specify a link here display when the user opens the test result. This is optional'
+      desc 'A longer description of what this assertion tests for'
+   }
+   your code here
+   assert (expression that evaluates to a boolean), 'This message displays on failure'
+end
+```
+
 
 
 
