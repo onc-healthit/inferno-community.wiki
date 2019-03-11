@@ -1,9 +1,9 @@
-The tests Inferno runs are determined by "modules". Each module contains some metadata as well as a collection of test sets. Each test set 
+The tests Inferno runs are determined by "modules". These modules are defined by files in the lib/app/modules directory. Each module contains some metadata as well as a collection of test sets. Each test set represents a collection of test groups, and each test group represents a collection of sequences. 
 
-Testing in Inferno is split up into discrete "sequences". Each sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server is able to supply a properly formatted conformance statement. It does this by checking the result of a series of assertions. 
+A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server is able to supply a properly formatted conformance statement. It does this by checking the result of a series of assertions. 
 
 ## Creating a Sequence File
-These sequences are defined by files under the lib/app/modules directory. Each sequence derives from the SequenceBase class which provides properties and functionality needed to run the sequence. 
+Each sequence derives from the SequenceBase class which provides properties and functionality needed to run the sequence. 
 
 | Property | Description |
 | --- | --- |
@@ -35,6 +35,7 @@ test 'Short description of what this assertion tests for' do
 end
 ```
 
-
+# Creating A Module File
+Once you have the sequences you want to add, you can add them to an existing module file or create a new one. 
 
 
