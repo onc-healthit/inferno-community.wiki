@@ -1,6 +1,16 @@
-The tests Inferno runs are determined by "modules". These modules are defined by files in the lib/app/modules directory. Each module contains some metadata as well as a collection of test sets. Each test set represents a collection of test groups, and each test group represents a collection of sequences. 
+## Test Structure
+The total collection, order, and grouping of tests an Inferno instance is able to run is called a module. A module is comprised of "test sets", each of which contains a view and a collection of test groups. The view determines how the tests are presented to the user and the test groups are ordered collections of sequences that share a common theme. 
 
-A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server is able to supply a properly formatted conformance statement. It does this by checking the result of a series of assertions. 
+A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server has a properly formatted conformance statement. It does this by testing if the supplied statement states JSON support, describes SMART on FHIR core capabilities, and lists supported Argonaut profiles. Each of these tests is comprised of several "assertions"
+
+```
+Module
+  Test Sets
+    Test Groups
+      Sequences
+        Tests
+          Assertions
+```
 
 ## Creating a Sequence File
 Each sequence derives from the SequenceBase class which provides properties and functionality needed to run the sequence. 
