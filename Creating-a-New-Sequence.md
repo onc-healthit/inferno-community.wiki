@@ -1,5 +1,5 @@
 ## Test Structure
-The total collection, order, and grouping of tests an Inferno instance is able to run is called a module. A module is comprised of "test sets", each of which contains a view and a collection of test groups. The view determines how the tests are presented to the user and the test groups are ordered collections of sequences that share a common theme. 
+The total collection, order, and grouping of tests in an Inferno instance is called a module. A module is comprised of "test sets", each of which contains a view and a collection of test groups. The view determines how the tests are presented to the user and the test groups are ordered collections of sequences that share a common theme. 
 
 A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server has a properly formatted conformance statement. It does this by testing if the supplied statement states JSON support, describes SMART on FHIR core capabilities, and lists supported Argonaut profiles. Each of these tests is comprised of several "assertions", which are just checks to see if something is true.
 
@@ -13,7 +13,7 @@ Module
 ```
 
 ## Creating a Sequence File
-Each sequence derives from the SequenceBase class which provides properties and functionality needed to run the sequence. 
+Each sequence derives from the SequenceBase class which provides the properties and functionality needed to run the sequence. 
 
 | Property | Description |
 | --- | --- |
@@ -25,6 +25,8 @@ Each sequence derives from the SequenceBase class which provides properties and 
 | defines | List of variables that this sequence provides values for. These are effectively outputs of the sequence that gets saved to the testing instance. |
 | optional | If specified, makes the sequence not count against the overall result of the test group. |
 | show_uris | If specified, shows the launch and redirect URI's in the modal popup when run. |
+| conformance_supports | Resource that the sequence is testing. If the conformance statement does not indicate support for this resource, a warning message is displayed in the sequence |
+
 
 You can also extend sequences to create child sequences. Child sequences will contain all the tests of the parent, but will also have its own properties and tests. You must include `extends_sequence ParentSequence` in the child for this to work. See argonaut_conformance_sequence.rb as an example.
 
