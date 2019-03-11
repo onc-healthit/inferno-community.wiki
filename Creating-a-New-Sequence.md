@@ -47,7 +47,36 @@ test 'Short description of what this assertion tests for' do
 end
 ```
 
-# Creating A Module File
+# Creating a Module File
 Once you have the sequences you want to add, you can add them to an existing module file or create a new one. 
-
-
+```
+name: example_module
+title: Title you want displayed on the landing page
+description: This is a long description of the tests to appear under the title. 
+fhir_version: dstu2
+hide_optional: true
+default_test_set: test_set_1
+test_sets:
+  test_set_1:
+    view: guided
+    tests:
+      -name: Test Group 1
+       overview: Overview for test group 1.
+       input_instructions: instructions for inputs needed for test group 1
+       sequences:
+         -sequence: sequence1
+          title: Override sequence title
+         -sequence2
+      -name: Test Group 2
+       overview: Overview for test group 2
+       input_instructions: instructions for inputs needed for test group 2
+       sequences:
+         -sequence: sequence3
+          description: Override the sequence description
+          variable_defaults:
+            variable: add a default value for the variable specified when running this sequence
+       lock_variables:
+         - locked_variable1
+         - locked_variable2
+       run_all: true
+```
