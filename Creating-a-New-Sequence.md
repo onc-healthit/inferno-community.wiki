@@ -1,4 +1,6 @@
-Testing in Inferno is split up into discrete "sequences". Each sequence represents some aspect of the API you want to test and is comprised of smaller "assertions". For example, the Conformance Statement sequence is meant to test if the specified server is able to supply a properly formatted conformance statement. It does this by checking a series of assertions and determines the sequence result based on if each assertion passed or failed. 
+The tests Inferno runs are determined by "modules". Each module contains some metadata as well as a collection of test sets. Each test set 
+
+Testing in Inferno is split up into discrete "sequences". Each sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server is able to supply a properly formatted conformance statement. It does this by checking the result of a series of assertions. 
 
 ## Creating a Sequence File
 These sequences are defined by files under the lib/app/modules directory. Each sequence derives from the SequenceBase class which provides properties and functionality needed to run the sequence. 
@@ -14,9 +16,13 @@ These sequences are defined by files under the lib/app/modules directory. Each s
 | optional | If specified, makes the sequence not count against the overall result of the test group. |
 | show_uris | If specified, shows the launch and redirect URI's in the modal popup when run. |
 
-### Adding Assertions
+You can also extend sequences to create child sequences. Child sequences will contain all the tests of the parent, but will also have its own properties and tests. You must include `extends_sequence ParentSequence` in the child for this to work. See argonaut_conformance_sequence.rb as an example.
 
-Assertions can be added to a sequence through the function "test". 
+
+### Adding Tests to a Sequence
+
+Tests can be added to a sequence through the function "test".  Each test contains some metadata about itself followed by a series of "assertions". An assertion simply checks to see if some value evaluates to true. If one assertion evaluates to false, then the test ends and the rest of the assertions are not run. 
+ 
 ```ruby
 test 'Short description of what this assertion tests for' do 
    metadata {
