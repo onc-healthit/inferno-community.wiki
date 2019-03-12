@@ -1,9 +1,9 @@
 ## Understanding the Testing Structure
 The total collection, order, and grouping of tests in an Inferno instance is called a module. A module is comprised of "test sets", each of which contains a view and a collection of test groups. The view determines how the tests are presented to the user and the test groups are ordered collections of sequences that share a common theme. 
 
-There are currently only two view built into Inferno, "default" and "guided". The default view is meant to be a more free-form way of performing tests where you are able to run sequences in any order. The guided view is meant to be used in a certification context where there's a defined order to which you run the sequences.
-
 A sequence represents some aspect of the API you want to test and is comprised of smaller "tests". For example, the Conformance Statement sequence is meant to test if the specified server has a properly formatted conformance statement. It does this by testing if the supplied conformance statement describes SMART on FHIR core capabilities, states JSON support, and lists supported Argonaut profiles. Each of these tests is comprised of several "assertions", which are just checks to see if something is true.
+
+There are currently only two view built into Inferno, "default" and "guided". The default view is meant to be a more free-form way of performing tests where you are able to run sequences in any order. The guided view is meant to be used in a certification context where there's a defined order to which you run the sequences.
 
 The following represents the hierarchy of testing entities within Inferno:
 ```
@@ -30,7 +30,7 @@ The following is a list of sequence properties and what they are for:
 | defines | List of variables that this sequence provides values for. These are effectively outputs of the sequence that gets saved to the testing instance. |
 | optional | If specified, makes the sequence not count against the overall result of the test group. |
 | show_uris | If specified, shows the launch and redirect URI's in the modal popup when run. |
-| conformance_supports | Resource that the sequence is testing. If the conformance statement does not indicate support for this resource, a warning message is displayed in the sequence |
+| conformance_supports | Optional - Resource that the sequence is testing. If the conformance statement does not indicate support for this resource, a warning message is displayed in the sequence. |
 
 Example of a custom sequence:
 ```ruby
@@ -52,7 +52,9 @@ You can also extend sequences to create child sequences. Child sequences will co
 ### Adding Tests to a Sequence
 
 Tests can be added to a sequence through the function "test".  Each test contains some metadata about itself followed by a series of "assertions". An assertion simply checks to see if some value evaluates to true. If one assertion evaluates to false, then the test ends and the rest of the assertions are not run. 
- 
+
+Example of a custom test:
+
 ```ruby
 test 'Short description of what this assertion tests for' do 
    metadata {
