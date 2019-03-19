@@ -14,6 +14,7 @@
   - [[Using with Continuous Integration Systems]]
   - [[Troubleshooting]]
 - Contributing to Inferno
+  - [[Inferno Architecture]]
   - [[Creating a New Sequence]]
   - [[Inferno Development Methodology]]
 
