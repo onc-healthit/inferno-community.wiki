@@ -13,7 +13,6 @@
   - [[Configuring Inferno]]
   - [[Using with Continuous Integration Systems]]
   - [[Troubleshooting]]
-
 - Contributing to Inferno
   - [[Creating a New Sequence]]
   - [[Inferno Development Methodology]]
