@@ -11,7 +11,7 @@
     - [Athena Health](https://github.com/siteadmin/inferno/wiki/Athena-Health)
 - Installing and Running Inferno
   - [[Configuring Inferno]]
-  - [[Installing ValueSet Validators]]
+  - [[Installing Terminology Validators]]
   - [[Using with Continuous Integration Systems]]
   - [[Troubleshooting]]
 - Contributing to Inferno
