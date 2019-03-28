@@ -9,7 +9,7 @@
     - [Cerner](https://github.com/siteadmin/inferno/wiki/Cerner-Sandbox)
     - [HSPC](https://github.com/siteadmin/inferno/wiki/HSPC-Sandbox)
     - [Athena Health](https://github.com/siteadmin/inferno/wiki/Athena-Health)
-- Running Inferno
+- Installing and Running Inferno
   - [[Configuring Inferno]]
   - [[Installing ValueSet Validators]]
   - [[Using with Continuous Integration Systems]]
