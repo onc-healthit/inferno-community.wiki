@@ -1,5 +1,3 @@
-## Optional Terminology Support
-
 In order to validate terminologies Inferno can be loaded with files generated from the 
 Unified Medical Language System (UMLS).  The UMLS is distributed by the National Library of Medicine (NLM)
 and requires an account to access.
