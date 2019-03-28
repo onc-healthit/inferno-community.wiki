@@ -11,6 +11,7 @@
     - [Athena Health](https://github.com/siteadmin/inferno/wiki/Athena-Health)
 - Running Inferno
   - [[Configuring Inferno]]
+  - [[ValueSet Validation]]
   - [[Using with Continuous Integration Systems]]
   - [[Troubleshooting]]
 - Contributing to Inferno
