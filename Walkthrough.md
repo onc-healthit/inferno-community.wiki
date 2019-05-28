@@ -36,7 +36,7 @@ Note that we will be alternating between the HSPC Sandbox system and Inferno thr
 
 Now that you have a sandbox FHIR server set up, you can start using Inferno:
 
-* Go to http://inferno.healthit.gov/inferno
+* Go to http://inferno.healthit.gov
 * Select 'Try It Here' ONC Program Edition', which is an instance of Inferno configured to specifically test the requirements of the criteria in the ONC proposed rule.
 
 ![Inferno Splash](images/inferno_landing.png)
