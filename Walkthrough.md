@@ -65,7 +65,7 @@ The first step, 'Discovery and Registration', verifies that the system is capabl
 
 * Note the 'Launch URI' and 'Redirect URI' fields
 * In a separate window, manually register Inferno as an app in your HSPC Sandbox by clicking on the '+' icon in the 'Apps' section of the sandbox.  Enter in the 'Launch URI' and 'Redirect URI' and give the app a reasonable name (e.g. Inferno).  You can choose either a Confidential or Public Client, for the purpose of this demo choose Public.
-* At the time of the writing of this guide, HSPC did not fully support the scope requirements of the SMART App Launch Guide, and therefore fails if default scopes are used.  For the purposes of this walkthrough, set the scope to  `launch/patient openid profile offline_access launch patient/*.* user/*.*`  
+* At the time of the writing of this guide, HSPC did not fully support the scope requirements of the SMART App Launch Guide, and therefore fails if default scopes are used.  For the purposes of this walkthrough, set the scope to  `launch launch/patient offline_access openid profile user/*.* patient/*.*`  
 * Click save to finish registering Inferno as an app.
 
 ![HSPC Manual Registration](images/manual_registration.png)
@@ -91,7 +91,7 @@ After you have finished reviewing the results from the Discovery and Registratio
 
 ![Standalone Screenshot](images/standalone_screenshot.png)
 
-* The HSPC Sandbox does not fully support the requirements of the SMART App Launch guide, and therefore rejects the pre-filled set of scopes required by default.  Enter in the following scopes instead: `launch/patient user/*.* openid profile offline_access`.
+* The HSPC Sandbox does not fully support the requirements of the SMART App Launch guide, and therefore rejects the pre-filled set of scopes required by default.  Enter in the following scopes instead: `launch launch/patient offline_access openid profile user/*.* patient/*.*`.
 
 ![Standalone Modal](images/standalone_modal.png)
 
@@ -113,7 +113,7 @@ Continue on to the 'EHR Launch' set of tests.  This set of tests requires the us
 
 ![EHR Prerun](images/inferno_ehr_prerun.png)
 
-* The HSPC Sandbox does not fully support the requirements of the SMART App Launch guide, and therefore rejects the pre-filled set of scopes required by default.  Enter in the following scopes instead: `launch/patient user/*.* openid profile offline_access`.
+* The HSPC Sandbox does not fully support the requirements of the SMART App Launch guide, and therefore rejects the pre-filled set of scopes required by default.  Enter in the following scopes instead: `launch launch/patient offline_access openid profile user/*.* patient/*.*`.
 
 ![EHR Modal](images/ehr_modal.png)
 
