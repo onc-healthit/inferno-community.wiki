@@ -12,6 +12,6 @@ While FHIR is central to these APIs, many of the testing requirements are define
 
 While Inferno tries to make it really easy to test FHIR as a specification, it is also designed to support testing things that may not look anything like FHIR's simple request-response RESTful interface (e.g. the SMART EHR Launch Sequence).  If you can write logic to represent tests in Ruby, you should be able to provide conformance tests using Inferno.  That allows Inferno great flexibility to perform testing of additional standards ONC's base criteria expands over time.  It also means that Inferno should be flexible to handle most any testing situation, without artificially limiting testing to what falls into the traditional 'FHIR' scope.
 
-Inferno's API is currently in a very early stage, but others are encouraged to reuse Inferno and provide feedback on how well it is suited to test their use case.  Currently that requires users to clone the Inferno repository, and to add their our own [tests](creating-a-new-sequence.md).  The team expects to have an improved API for extension in the next major release.  Please let us know how you would like to use Inferno to help us guide that API.
+Inferno's API is currently in a very early stage, but others are encouraged to reuse Inferno and provide feedback on how well it is suited to test their use case.  Currently that requires users to clone the Inferno repository, and to add their our own [tests](Creating-a-New-Sequence).  The team expects to have an improved API for extension in the next major release.  Please let us know how you would like to use Inferno to help us guide that API.
 
-[[Creating a New Sequence]
+[[Creating a New Sequence]]
