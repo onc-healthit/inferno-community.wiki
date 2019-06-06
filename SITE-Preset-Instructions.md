@@ -5,22 +5,19 @@ These instructions describe how to use Inferno with the FHIR Sandbox provided by
 * [Step 3: EHR Practitioner App](#step-3-ehr-practitioner-app)
 * [Step 4: Data Access](#step-4-data-access)
 
-To start, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. 
+To start, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. Click "Begin."
 index_page
 
 
 ## Step 1: Discovery & Registration
 
-a. Click "Begin."
-insert index_page
-
-b. Click "Start" on the Discovery and Registration page. 
+a. Click "Start" on the Discovery and Registration page. 
 insert dr_home
 
-c. In the pop-up, notice that the "Client ID" and "Client Secret" fields have already been filled in. Click "Execute."
+b. In the pop-up, notice that the "Client ID" and "Client Secret" fields have already been filled in. Click "Execute."
 insert dr_pop
 
-d. After the tests have completed running, you may click on the "Show Details" button for any of the tests to see more information about them. When you are ready to continue, click on "Standalone Patient App" at the top of the page. 
+c. After the tests have completed running, you may click on the "Show Details" button for any of the tests to see more information about them. When you are ready to continue, click on "Standalone Patient App" at the top of the page. 
 insert dr_complete
 
 ## Step 2: Standalone Patient App
