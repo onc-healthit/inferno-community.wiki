@@ -58,6 +58,7 @@ c. The pop up "Waiting at LAUNCH URI" should appear. In a separate tab, go to th
 [[images/preset_images/ehr_wait.png]]
 
 d. Ensure that the FHIR Server is on version DSTU2, and click on "Login."
+[[images/preset_images/ehr_login.png]]
 
 e. Login with the same credentials as in Step 2d. 
 Username: demouser Password: Demouser1!
