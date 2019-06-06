@@ -24,15 +24,13 @@ c. After the tests have completed running, you may click on the "Show Details" b
 a. Click "Start" on the Standalone Patient App page.
 [[images/preset_images/spa_home.png]]
 
-b. In the pop up, all of the fields should already be filled in. Scroll to the bottom of the pop-up and click "Execute."
+b. In the pop-up, all of the fields should already be filled in. Scroll to the bottom of the pop-up and click "Execute."
 [[images/preset_images/spa_pop.png]]
 
 c. Inferno will ask you for permission to be redirected to an external website. Click "Continue."
 [[images/preset_images/spa_ext.png]]
 
-d. Inferno will redirect you to the login page for the SITE FHIR Server. Use the demo username and password to login. 
-
-Username: demouser Password: Demouser1!
+d. Inferno will redirect you to the login page for the SITE FHIR Server. Use the demo username and password to login. _(Username: demouser Password: Demouser1!)_
 
 <img src="images/preset_images/spa_login.png" width="450">
 
@@ -51,17 +49,16 @@ g. After the tests have completed running, click on "EHR Practitioner App" to co
 a. Click "Start" on the EHR Practitioner App page. 
 [[images/preset_images/ehr_home.png]]
 
-b. Scroll to the bottom of the pop up and click "Execute."
+b. Scroll to the bottom of the pop-up and click "Execute."
 [[images/preset_images/ehr_pop.png]]
 
-c. The pop up "Waiting at LAUNCH URI" should appear. In a separate tab, go to the [SITE FHIR Server Website](https://fhir.sitenv.org/secure/). 
+c. The pop-up "Waiting at LAUNCH URI" should appear. In a separate tab, go to the [SITE FHIR Server Website](https://fhir.sitenv.org/secure/). 
 [[images/preset_images/ehr_wait.png]]
 
 d. Ensure that the FHIR Server is on version DSTU2, and click on "Login."
 [[images/preset_images/ehr_login.png]]
 
-e. Login with the same credentials as in Step 2d. 
-Username: demouser Password: Demouser1!
+e. Login with the same credentials as in Step 2d. _(Username: demouser Password: Demouser1!)_
 
 <img src="images/preset_images/spa_login.png" width="450">
 
@@ -72,7 +69,7 @@ f. Click "Edit an Existing Client."
 g. Click "Launch App" under the Inferno client. 
 [[images/preset_images/ehr_launch.png]]
 
-h. Launching the app from the SITE website should then redirect back to Inferno. Click "Continue" again on the pop up to allow redirection to an external website. 
+h. Launching the app from the SITE website should then redirect back to Inferno. Click "Continue" again on the pop-up to allow redirection to an external website. 
 
 i. Click "Allow" and click on any patient name, the same as Steps 2e-f. 
 
