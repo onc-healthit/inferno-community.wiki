@@ -5,7 +5,7 @@ These instructions describe how to use Inferno with the FHIR Sandbox provided by
 * [Step 3: EHR Practitioner App](#step-3-ehr-practitioner-app)
 * [Step 4: Data Access](#step-4-data-access)
 
-To get started, go to <a href="https://inferno.healthit.gov/inferno/" target="_blank">Inferno</a>, scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. Click "Begin."
+To get started, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. Click "Begin."
 [[images/preset_images/index_page.png]]
 
 ## Step 1: Discovery & Registration
@@ -52,7 +52,8 @@ a. Click "Start" on the EHR Practitioner App page.
 b. Scroll to the bottom of the pop-up and click "Execute."
 [[images/preset_images/ehr_pop.png]]
 
-c. The pop-up "Waiting at LAUNCH URI" should appear. In a separate tab, go to the <a href="https://fhir.sitenv.org/secure/" target="_blank">SITE FHIR Server Website</a>. 
+c. The pop-up "Waiting at LAUNCH URI" should appear. In a separate tab, go to the 
+[SITE FHIR Server Website](https://fhir.sitenv.org/secure/).
 
 [[images/preset_images/ehr_wait.png]]
 
