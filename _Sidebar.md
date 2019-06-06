@@ -17,6 +17,6 @@
     - [HSPC](https://github.com/siteadmin/inferno/wiki/HSPC-Sandbox)
     - [Athena Health](https://github.com/siteadmin/inferno/wiki/Athena-Health)
 - Preset FHIR Server Instructions 
-    - [[SITE Sandbox Preset Instructions]]
+    - [[SITE Preset Instructions]]
 
 
