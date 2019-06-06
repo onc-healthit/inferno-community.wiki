@@ -6,11 +6,6 @@ These instructions describe how to use Inferno with the FHIR Sandbox provided by
 * [Step 4: Data Access](#step-4-data-access)
 
 To get started, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. Click "Begin."
-
-![index_page](images/preset_images/index_page.png)
-
-<img src="images/preset_images/index_page.png" width="48">
-
 [[images/preset_images/index_page.png]]
 
 ## Step 1: Discovery & Registration
