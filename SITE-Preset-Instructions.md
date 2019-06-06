@@ -1,12 +1,15 @@
-These instructions are for how to use Inferno with the FHIR Sandbox provided by SITE. 
+These instructions describe how to use Inferno with the FHIR Sandbox provided by SITE. 
 
-[Step 1: Discovery & Registration]([[Step 1: Discovery & Registration]])
-Step 1: Discovery & Registration
-Step 2: Standalone Patient App
-Step 3: EHR Practitioner App
-Step 4: Data Access
+* [Step 1: Discovery & Registration](#step-1-discovery-&-registration)
+* [Step 2: Standalone Patient App](#step-2-standalone-patient-app)
+* [Step 3: EHR Practitioner App](#step-3-ehr-practitioner-app)
+* [Step 4: Data Access](#step-4-data-access)
 
-# Step 1: Discovery & Registration
+To start, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. 
+index_page
+
+
+## Step 1: Discovery & Registration
 
 a. Click "Begin."
 insert index_page
@@ -20,7 +23,7 @@ insert dr_pop
 d. After the tests have completed running, you may click on the "Show Details" button for any of the tests to see more information about them. When you are ready to continue, click on "Standalone Patient App" at the top of the page. 
 insert dr_complete
 
-# Step 2: Standalone Patient App
+## Step 2: Standalone Patient App
 
 a. Click "Start" on the Standalone Patient App page.
 insert spa_home
@@ -45,7 +48,7 @@ spa_patient
 g. After the tests have completed running, click on "EHR Practitioner App" to continue. 
 spa_complete
 
-# Step 3: EHR Practitioner App
+## Step 3: EHR Practitioner App
 
 a. Click "Start" on the EHR Practitioner App page. 
 ehr_home
@@ -74,7 +77,7 @@ i. Click "Allow" and click on any patient name, the same as Steps 2e-f.
 j. After the tests have completed running, click on "Data Access" to continue. 
 ehr_complete
 
-# Step 4: Data Access
+## Step 4: Data Access
 
 a. Click "Start."
 data_home
@@ -84,5 +87,4 @@ data_pop
 
 c. Testing is complete! No worries if some of the tests don't pass. 
 data_complete
-
 
