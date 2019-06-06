@@ -4,6 +4,7 @@ These instructions describe how to use Inferno with the FHIR Sandbox provided by
 * [Step 2: Standalone Patient App](#step-2-standalone-patient-app)
 * [Step 3: EHR Practitioner App](#step-3-ehr-practitioner-app)
 * [Step 4: Data Access](#step-4-data-access)
+* [Troubleshooting](#troubleshooting)
 
 To get started, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. Click "Begin."
 [[images/preset_images/index_page.png]]
@@ -92,3 +93,19 @@ b. In the pop-up, click "Execute."
 
 c. Testing is complete! No worries if some of the tests don't pass. 
 [[images/preset_images/data_complete.png]]
+
+## Troubleshooting
+
+Check that SITE FHIR server information is correct: 
+* Go to [SITE FHIR Server Website](https://fhir.sitenv.org/secure/).
+* Log in on the DSTU2 FHIR server (_Username: demouser Password: Demouser1!_)
+* Click "Edit Existing Client"
+* Click "Edit" on the "Inferno" client
+* Ensure that the information in the pop-up is the same as below. 
+<img src="images/preset_images/edit_client.png" width="450">
+
+Check all of the inputted information is correct:
+* Server URI: https://fhir.sitenv.org/secure/fhir
+* Module: Proposed ONC Health IT Certification Tests
+* Client ID: vkPKDPcTIEMaw5Uf-DdUUtNMFMZaX0
+* Client Secret: LS1nY3JFU3FDeEs0cWoxQWF6TVJFNU05RmZZNGZhZ2Vwb2JYWjdSWWJGakwwNTZ2Vng=
