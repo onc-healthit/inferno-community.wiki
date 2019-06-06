@@ -34,11 +34,11 @@ d. Inferno will redirect you to the login page for the SITE FHIR Server. Use the
 
 Username: demouser Password: Demouser1!
 
-<img src="images/preset_images/spa_login.png" width="400">
+<img src="images/preset_images/spa_login.png" width="450">
 
 e. Click "Allow" to let Inferno have access to the requested scopes. 
 
-<img src="images/preset_images/spa_allow.png" width="400">
+<img src="images/preset_images/spa_allow.png" width="450">
 
 f. Click on any patient name to select them for the test. 
 [[images/preset_images/spa_patient.png]]
@@ -62,9 +62,11 @@ d. Ensure that the FHIR Server is on version DSTU2, and click on "Login."
 e. Login with the same credentials as in Step 2d. 
 Username: demouser Password: Demouser1!
 
+<img src="images/preset_images/spa_login.png" width="450">
+
 f. Click "Edit an Existing Client."
 
-<img src="images/preset_images/ehr_edit.png" width="300">
+<img src="images/preset_images/ehr_edit.png" width="450">
 
 g. Click "Launch App" under the Inferno client. 
 [[images/preset_images/ehr_launch.png]]
@@ -73,7 +75,7 @@ h. Launching the app from the SITE website should then redirect back to Inferno.
 
 i. Click "Allow" and click on any patient name, the same as Steps 2e-f. 
 
-<img src="images/preset_images/spa_allow.png" width="400">
+<img src="images/preset_images/spa_allow.png" width="450">
 [[images/preset_images/spa_patient.png]]
 
 j. After the tests have completed running, click on "Data Access" to continue. 
