@@ -101,11 +101,6 @@ Check that SITE FHIR server information is correct:
 * Log in on the DSTU2 FHIR server (_Username: demouser Password: Demouser1!_)
 * Click "Edit Existing Client"
 * Click "Edit" on the "Inferno" client
+* If there is no "Inferno" client, then go back to the previous page, click "Register a New Client."
 * Ensure that the information in the pop-up is the same as below. 
 <img src="images/preset_images/edit_client.png" width="450">
-
-Check all of the inputted information is correct:
-* Server URI: https://fhir.sitenv.org/secure/fhir
-* Module: Proposed ONC Health IT Certification Tests
-* Client ID: vkPKDPcTIEMaw5Uf-DdUUtNMFMZaX0
-* Client Secret: LS1nY3JFU3FDeEs0cWoxQWF6TVJFNU05RmZZNGZhZ2Vwb2JYWjdSWWJGakwwNTZ2Vng=
