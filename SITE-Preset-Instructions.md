@@ -33,10 +33,12 @@ c. Inferno will ask you for permission to be redirected to an external website. 
 d. Inferno will redirect you to the login page for the SITE FHIR Server. Use the demo username and password to login. 
 
 Username: demouser Password: Demouser1!
-<img src="images/preset_images/spa_login.png" width="300">
+
+<img src="images/preset_images/spa_login.png" width="500">
 
 e. Click "Allow" to let Inferno have access to the requested scopes. 
-[[images/preset_images/spa_allow.png]]
+
+<img src="images/preset_images/spa_allow.png" width="300">
 
 f. Click on any patient name to select them for the test. 
 [[images/preset_images/spa_patient.png]]
