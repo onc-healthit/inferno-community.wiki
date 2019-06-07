@@ -91,8 +91,7 @@ a. Click "Start" on the Data Access page.
 b. In the pop-up, click "Execute."
 [[images/preset_images/data_pop.png]]
 
-c. Testing is complete! No worries if some of the tests don't pass. 
-[[images/preset_images/data_complete.png]]
+c. Testing is complete! No worries if some of the tests don't pass.
 
 ## Troubleshooting
 
@@ -103,4 +102,11 @@ Check that SITE FHIR server information is correct:
 * Click "Edit" on the "Inferno" client
 * If there is no "Inferno" client, then go back to the previous page, click "Register a New Client."
 * Ensure that the information in the pop-up is the same as below. 
+  * Contact Name: Robert Scanlon
+  * Contact Email: rscanlon@mitre.org
+  * Organization Name: MITRE
+  * Client Name: Inferno
+  * Redirect URL: https://inferno.healthit.gov/inferno/oauth2/static/redirect
+  * Launch URL: https://inferno.healthit.gov/inferno/oauth2/static/launch
+
 <img src="images/preset_images/edit_client.png" width="450">
