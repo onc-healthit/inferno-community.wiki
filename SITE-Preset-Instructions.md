@@ -69,7 +69,7 @@ f. Click "Edit an Existing Client."
 
 <img src="images/preset_images/ehr_edit.png" width="450">
 
-g. Click "Launch App" under the Inferno client. 
+g. Click "Launch App" under the "Inferno healthit" client. 
 [[images/preset_images/ehr_launch.png]]
 
 h. Launching the app from the SITE website should then redirect back to Inferno. Click "Continue" again on the pop-up to allow redirection to an external website. 
@@ -99,8 +99,7 @@ Check that SITE FHIR server information is correct:
 * Go to [SITE FHIR Server Website](https://fhir.sitenv.org/secure/).
 * Log in on the DSTU2 FHIR server (_Username: demouser Password: Demouser1!_)
 * Click "Edit Existing Client"
-* Click "Edit" on the "Inferno" client
-* If there is no "Inferno" client, then go back to the previous page, click "Register a New Client."
+* Click "Edit" on the "Inferno healthit" client
 * Ensure that the information in the pop-up is the same as below. 
   * Contact Name: Robert Scanlon
   * Contact Email: rscanlon@mitre.org
