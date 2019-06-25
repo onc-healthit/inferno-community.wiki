@@ -6,7 +6,7 @@ These instructions describe how to use Inferno with the FHIR Sandbox provided by
 * [Step 4: Data Access](#step-4-data-access)
 * [Troubleshooting](#troubleshooting)
 
-To get started, go to [Inferno](https://inferno.healthit.gov/inferno/), scroll to the bottom of the page and select "SITE FHIR Sandbox" from the preset vendor configurations. Click "Begin."
+To get started, go to [Inferno](https://inferno.healthit.gov/inferno/#preset-site_healthit_gov). Click "Begin."
 [[images/preset_images/index_page.png]]
 
 ## Step 1: Discovery & Registration
@@ -69,7 +69,7 @@ f. Click "Edit an Existing Client."
 
 <img src="images/preset_images/ehr_edit.png" width="450">
 
-g. Click "Launch App" under the Inferno client. 
+g. Click "Launch App" under the "Inferno healthit" client. 
 [[images/preset_images/ehr_launch.png]]
 
 h. Launching the app from the SITE website should then redirect back to Inferno. Click "Continue" again on the pop-up to allow redirection to an external website. 
@@ -91,8 +91,7 @@ a. Click "Start" on the Data Access page.
 b. In the pop-up, click "Execute."
 [[images/preset_images/data_pop.png]]
 
-c. Testing is complete! No worries if some of the tests don't pass. 
-[[images/preset_images/data_complete.png]]
+c. Testing is complete! No worries if some of the tests don't pass.
 
 ## Troubleshooting
 
@@ -100,7 +99,13 @@ Check that SITE FHIR server information is correct:
 * Go to [SITE FHIR Server Website](https://fhir.sitenv.org/secure/).
 * Log in on the DSTU2 FHIR server (_Username: demouser Password: Demouser1!_)
 * Click "Edit Existing Client"
-* Click "Edit" on the "Inferno" client
-* If there is no "Inferno" client, then go back to the previous page, click "Register a New Client."
+* Click "Edit" on the "Inferno healthit" client
 * Ensure that the information in the pop-up is the same as below. 
+  * Contact Name: Robert Scanlon
+  * Contact Email: rscanlon@mitre.org
+  * Organization Name: MITRE
+  * Client Name: Inferno
+  * Redirect URL: https://inferno.healthit.gov/inferno/oauth2/static/redirect
+  * Launch URL: https://inferno.healthit.gov/inferno/oauth2/static/launch
+
 <img src="images/preset_images/edit_client.png" width="450">
