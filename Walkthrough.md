@@ -59,7 +59,7 @@ The first step, 'Discovery and Registration', verifies that the system is capabl
 
 ![Inferno First Step](images/inferno_first_step.png)
 
-* Click Start.  You will presented with a modal that provides necessary registration information for Inferno for use in HSPC, and accepts a 'Client ID' field.
+* Click 'Run Tests.'  You will presented with a modal that provides necessary registration information for Inferno for use in HSPC, and accepts a 'Client ID' field.
 
 ![Inferno Discovery Modal](images/discover_modal.png)
 
@@ -75,7 +75,7 @@ The first step, 'Discovery and Registration', verifies that the system is capabl
 
 ![Discovery Complete](images/discovery_complete.png)
 
-* Inferno provides in-depth information about what occured during the course of the test to help debug any possible errors.  This includes pass/fail status on any given test, a list of errors, HTTP requests made during the course of the test, and a detailed test description.
+* Inferno provides in-depth information about what occurred during the course of the test to help debug any possible errors.  This includes pass/fail status on any given test, a list of errors, HTTP requests made during the course of the test, and a detailed test description.
 * Click 'Show Details' to provide specifics of the test.
 
 ![Discovery Complete](images/result_details.png)
@@ -85,9 +85,9 @@ The first step, 'Discovery and Registration', verifies that the system is capabl
 
 ## Step 5: Perform Standalone Patient App Tests
 
-After you have finished reviewing the results from the Discovery and Registration tests, click on the 'Standalone Patient App' tab to progress to the next step in the test procedure. This test demonstrates that a server is capable of handling a standalone launch from a patient-centric application; e.g. a mobile device.  
+After you have finished reviewing the results from the Discovery and Registration tests, click 'Next' or click on the 'Standalone Patient App' tab to progress to the next step in the test procedure. This test demonstrates that a server is capable of handling a standalone launch from a patient-centric application; e.g. a mobile device.  
 
-* Click on the start button to begin.
+* Click on the 'Run Tests' button to begin.
 
 ![Standalone Screenshot](images/standalone_screenshot.png)
 
@@ -135,7 +135,7 @@ Continue on to the 'EHR Launch' set of tests.  This set of tests requires the us
 
 ## Step 7: Perform Data Access Tests
 
-At this point, the user should have received a Patient ID and be authorized to perform the required FHIR queries on the FHIR server.  Click on the 'Data Access' tab to begin testing that capability.
+At this point, the user should have received a Patient ID and be authorized to perform the required FHIR queries on the FHIR server.  Click 'Next' or on the 'Data Access' tab to begin testing that capability.
 
 ![Data Access](images/inferno_data_access.png)
 
