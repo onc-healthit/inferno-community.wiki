@@ -11,18 +11,18 @@ To get started, go to [Inferno](https://inferno.healthit.gov/inferno/#preset-sit
 
 ## Step 1: Discovery & Registration
 
-a. Click "Start" on the Discovery and Registration page. 
+a. Click "Run Tests" on the Discovery and Registration page. 
 [[images/preset_images/dr_home.png]]
 
 b. In the pop-up, notice that the "Client ID" and "Client Secret" fields have already been filled in. Click "Execute."
 [[images/preset_images/dr_pop.png]]
 
-c. After the tests have completed running, you may click on the "Show Details" button for any of the tests to see more information about them. When you are ready to continue, click on "Standalone Patient App" at the top of the page. 
+c. After the tests have completed running, you may click on the "Show Details" button for any of the tests to see more information about them. When you are ready to continue, click "Next."
 [[images/preset_images/dr_complete.png]]
 
 ## Step 2: Standalone Patient App
 
-a. Click "Start" on the Standalone Patient App page.
+a. Click "Run Tests" on the Standalone Patient App page.
 [[images/preset_images/spa_home.png]]
 
 b. In the pop-up, all of the fields should already be filled in. Scroll to the bottom of the pop-up and click "Execute."
@@ -42,12 +42,12 @@ e. Click "Allow" to let Inferno have access to the requested scopes.
 f. Click on any patient name to select them for the test. 
 [[images/preset_images/spa_patient.png]]
 
-g. After the tests have completed running, click on "EHR Practitioner App" to continue. 
+g. After the tests have completed running, click "Next" to continue. 
 [[images/preset_images/spa_complete.png]]
 
 ## Step 3: EHR Practitioner App
 
-a. Click "Start" on the EHR Practitioner App page. 
+a. Click "Run Tests" on the EHR Practitioner App page. 
 [[images/preset_images/ehr_home.png]]
 
 b. Scroll to the bottom of the pop-up and click "Execute."
@@ -80,18 +80,19 @@ i. Click "Allow" and click on any patient name, the same as Steps 2e-f.
 <img src="images/preset_images/spa_allow.png" width="450">
 [[images/preset_images/spa_patient.png]]
 
-j. After the tests have completed running, click on "Data Access" to continue. 
+j. After the tests have completed running, click "Next" to continue. 
 [[images/preset_images/ehr_complete.png]]
 
 ## Step 4: Data Access
 
-a. Click "Start" on the Data Access page. 
+a. Click "Run Tests" on the Data Access page. 
 [[images/preset_images/data_home.png]]
 
 b. In the pop-up, click "Execute."
 [[images/preset_images/data_pop.png]]
 
-c. Testing is complete! No worries if some of the tests don't pass.
+c. Testing is complete! Click "Report" to see the final results. 
+[[images/preset_images/data_complete.png]]
 
 ## Troubleshooting
 
