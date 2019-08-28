@@ -20,5 +20,7 @@ There are several components in validating the search results. The first is prof
 We also look through all the resources returned in the search and make sure they match the search parameters. 
 
 ## Interactions
+We test each 'SHOULD' and 'SHALL' interaction (for example read, vread, history-instance). 
 ## Must Support Elements
+Each profile contains some number of 'must support' elements. We follow the definition [here](https://www.hl7.org/fhir/us/core/general-guidance.html#must-support) to determine out testing procedure. Based on the wording of this guide, we decided to check if we've seen each of the must-support elements at least once from any of the returned resources. For example, we will check to see if any of the returned AllergyIntolerance resources in the AllergyIntolerance sequence contains a `verificationStatus` item. 
 ## Reference Resolution
