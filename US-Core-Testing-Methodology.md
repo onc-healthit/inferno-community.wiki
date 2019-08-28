@@ -5,7 +5,16 @@ This will send a search request for the resource associated with the sequence sa
 
 ## Search Tests
 Each sequence contains one test for each 'SHALL' and 'SHOULD' search parameter as described by the capability statement.
-#### Determining Search Parameters
+### Determining Search Parameters
 The tests assume that we already have a patient selected from either the standalone or EHR launch. We will base our searches off of this patient (there are exceptions, but we will get to that later).
 
 Most of the profiles have a search by patient. We will perform this search first using the patient ID we got earlier. We'll save the first resource returned from the response to base the rest of our searches. If no resources are found for the patient, then the rest of the sequence is skipped.
+
+We look at the response from the first search to base all the subsequent searches. For example, the Allergy Intolerance sequence contains a search by patient + clinical-status. The patient parameter is the same patient id as the first search, and the clinical-status parameter is extracted by looking for `AllergyIntolerance.clinicalStatus.coding.code` where `AllergyIntolerance` is the resource returned from the first search. 
+
+#### Comparators
+We also search for required comparators. Currently, the only comparators that are required are `le, lt, ge, gt` for certain date parameters. We extract the date from the first resource and then add or subtract a day depending on the comparator being used. 
+### Search Validation
+
+## Interactions
+## Reference Resolution
