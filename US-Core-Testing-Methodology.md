@@ -15,6 +15,9 @@ We look at the response from the first search to base all the subsequent searche
 #### Comparators
 We also search for required comparators. Currently, the only comparators that are required are `le, lt, ge, gt` for certain date parameters. We extract the date from the first resource and then add or subtract a day depending on the comparator being used. 
 ### Search Validation
+There are several components in validating the search results. The first is profile validation. We use [FHIR Crucible](https://github.com/fhir-crucible/) to parse and validate the resource. This step will validate quantities and valuesets. 
+
+We also look through all the resources returned in the search and make sure they match the search parameters. 
 
 ## Interactions
 ## Must Support Elements
