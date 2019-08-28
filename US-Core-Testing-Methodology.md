@@ -17,4 +17,5 @@ We also search for required comparators. Currently, the only comparators that ar
 ### Search Validation
 
 ## Interactions
+## Must Support Elements
 ## Reference Resolution
