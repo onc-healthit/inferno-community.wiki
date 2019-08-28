@@ -1,1 +1,11 @@
-Inferno's US Core tests check to make sure servers are complying with the US Core R4 capability statement as described [here](https://www.hl7.org/fhir/us/core/CapabilityStatement-us-core-server.html).
+Inferno's US Core tests check to make sure servers are complying with the US Core R4 capability statement as described [here](https://www.hl7.org/fhir/us/core/CapabilityStatement-us-core-server.html). Each profile corresponds to its own sequence. Each sequence contains the following tests:
+
+## Authorization Test
+This will send a search request for the resource associated with the sequence sans authorization token. We expect to receive either a 401 or 406 error as a response. The test fails if we receive anything else.
+
+## Search Tests
+Each sequence contains one test for each 'SHALL' and 'SHOULD' search parameter as described by the capability statement.
+#### Determining Search Parameters
+The tests assume that we already have a patient selected from either the standalone or EHR launch. We will base our searches off of this patient (there are exceptions, but we will get to that later).
+
+Most of the profiles have a search by patient. We will perform this search first using the patient ID we got earlier. We'll save the first resource returned from the response to base the rest of our searches. If no resources are found for the patient, then the rest of the sequence is skipped.
