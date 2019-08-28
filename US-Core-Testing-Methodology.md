@@ -1,0 +1,1 @@
+Inferno's US Core tests check to make sure servers are complying with the US Core R4 capability statement as described [here](https://www.hl7.org/fhir/us/core/CapabilityStatement-us-core-server.html).
