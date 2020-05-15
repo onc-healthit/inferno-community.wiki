@@ -80,7 +80,7 @@ only uses it to download the necessary files during this step.
 If this command fails, or you do not have a UMLS account, the file can be
 downloaded directly from the UMLS website.
 
-https://www.nlm.nih.gov/research/umls/licensedcontent/umlsknowledgesources.htm
+https://www.nlm.nih.gov/research/umls/licensedcontent/umlsknowledgesources.html
 
 ### Unzipping the UMLS files
 The UMLS files should be decompressed for processing and use.  The metamorphoSys utility provided
