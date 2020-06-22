@@ -48,9 +48,9 @@ Download the FHIR ValueSet and CodeSystem definitions:
 bundle exec rake terminology:download_program_terminology
 ```
 
-### Downloading the UMLS
+### Downloading the UMLS zip file
 
-Inferno provides a task which attempts to download the UMLS for you:
+Inferno provides a task which attempts to download the UMLS .zip file for you:
 
 ```sh
 bundle exec rake terminology:download_umls[username, password]
@@ -70,9 +70,9 @@ This command requires a valid UMLS `username` and `password`.  Inferno does not 
 only uses it to download the necessary files during this step.
 
 If this command fails, or you do not have a UMLS account, the file can be
-downloaded directly from the UMLS website.
+downloaded directly from the UMLS website. Inferno currently supports the `2019AB` UMLS release in our terminology system.
 
-https://www.nlm.nih.gov/research/umls/licensedcontent/umlsknowledgesources.html
+https://www.nlm.nih.gov/research/umls/licensedcontent/umlsarchives04.html#2019AB
 
 ### Unzipping the UMLS files
 The UMLS files should be decompressed for processing and use.  The metamorphoSys utility provided
