@@ -69,8 +69,8 @@ bundle exec rake 'terminology:download_umls[jsmith,hunter2!]'
 This command requires a valid UMLS `username` and `password`.  Inferno does not store this information and 
 only uses it to download the necessary files during this step.
 
-If this command fails, or you do not have a UMLS account, the file can be
-downloaded directly from the UMLS website. Inferno currently supports the `2019AB` UMLS release in our terminology system.
+If this command fails, or you do not have a UMLS account, the `Full Release` file can be
+downloaded directly from the UMLS website. Inferno currently supports the `2019AB` UMLS release version in our terminology system.
 
 https://www.nlm.nih.gov/research/umls/licensedcontent/umlsarchives04.html#2019AB
 
